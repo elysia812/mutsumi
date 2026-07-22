@@ -1,0 +1,31 @@
+# ========== JetBrains IDEs (保留你原来的) ==========
+/shelf/
+/workspace.xml
+/queries/
+/dataSources/
+/dataSources.local.xml
+/httpRequests/
+.idea/
+*.iml
+
+# ========== Node.js / 前端 核心忽略 ==========
+node_modules/
+/dist/
+/build/
+/.vite/
+/.cache/
+
+# ========== 环境变量（绝对禁止上传！） ==========
+.env
+.env.local
+.env.*.local
+
+# ========== 日志文件 ==========
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========== 操作系统垃圾文件 ==========
+.DS_Store
+Thumbs.db
